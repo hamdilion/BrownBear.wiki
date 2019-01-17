@@ -12,4 +12,4 @@
       <li>Nelsoni (extinct)</li>
     </ul>
 
-### "They're dangerous from what I hear, roaming, eating, prowling for a bite. Anyone is harmless until they're not. Very territorial mammals." 
+### "They're dangerous from what I hear, roaming, eating, prowling for a bite. Brown Bears are harmless until they are not. Very territorial beings and curious. "Curiosity always leads to something," what the ol hag used to preach, till we found out what she was hiding under the sheets *tehe. 
